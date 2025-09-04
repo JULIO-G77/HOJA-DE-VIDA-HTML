@@ -227,3 +227,8 @@ header {
   color: #facc15;
   font-weight: 600;
 }
+/* Ajustes finos para tema oscuro + amarillo */
+body { background: #0f0f0f; color: #eaeaea; }
+.btn-warning { font-weight: 600; }
+.card.bg-dark { border: 1px solid rgba(250, 204, 21, 0.15); }
+.navbar .navbar-brand span { color: #facc15; }
